@@ -19,6 +19,6 @@ Der neue Vergabe-Algortithmus soll auf Präferenzen basieren, die die Schüler:i
 
 1. Die Schüler bringen die verfügbaren Kurse pro Zeiteinheit in eine Reihenfolge gemäß Ihrer Präferenz
 1. Pro Vergabeplatz
-1. 1. Pro Kurs
-1. 1. 1. Test
+   1. Pro Kurs
+      1. Test
 
