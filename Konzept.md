@@ -18,5 +18,7 @@ Die folgenden Probleme sollen durch den neuen Vergabe-Mechanismus gelöst werden
 Der neue Vergabe-Algortithmus soll auf Präferenzen basieren, die die Schüler:innen über das überarbeitete System festlegen können. Bei der Vergabe versucht das System an, die optimale Verteilung zu ermitteln, so dass alle Schüler:innen möglichst genau ihre Präferenzen erfüllt bekommen.
 
 1. Die Schüler bringen die verfügbaren Kurse pro Zeiteinheit in eine Reihenfolge gemäß Ihrer Präferenz
-1. dsfsdf
+1. Pro Vergabeplatz
+1. 1. Pro Kurs
+1. 1. 1. Test
 
